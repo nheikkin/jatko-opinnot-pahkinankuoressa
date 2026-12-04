@@ -10,12 +10,13 @@ nav a{white-space:nowrap;background:#fff;border-radius:1rem;padding:.25rem .8rem
 main{max-width:80rem;margin:0 auto;padding:0 1rem 3rem}
 section{margin-top:1.6rem;scroll-margin-top:3.5rem}
 section h2{margin:0 0 .6rem;padding:.5rem .9rem;border-radius:.5rem;background:hsl(var(--hue),45%,32%);color:#fff;font-size:1.15rem} section h2 small{font-weight:400;opacity:.8;margin-left:.4rem}
-.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,17rem),1fr));gap:.8rem;align-items:start}
-article{background:#fff;border-radius:.6rem;overflow:hidden;box-shadow:0 1px 3px #0003;padding:0 .9rem .7rem;border-top:4px solid hsl(var(--hue),50%,55%)}
+.cards{columns:17rem;column-gap:.8rem}
+article{break-inside:avoid;margin:0 0 .8rem;background:#fff;border-radius:.6rem;overflow:hidden;box-shadow:0 1px 3px #0003;padding:0 .9rem .7rem;border-top:4px solid hsl(var(--hue),50%,55%)}
 article.needs-check{border-left:5px solid #e08a00}
 article img{display:block;width:calc(100% + 1.8rem);margin:0 -.9rem .5rem;height:11rem;object-fit:cover;background:#ddd}
 article h3{margin:.7rem 0 .3rem;font-size:1.02rem;line-height:1.3;overflow-wrap:anywhere} article img+h3{margin-top:.2rem}
 .card{color:#555;font-size:.88rem;margin:.2rem 0} article p{margin:.25rem 0;overflow-wrap:anywhere}
+.more{position:absolute;opacity:0;width:1px;height:1px} .more:focus+.clamp+label{outline:2px solid #4a2273} .clamp{display:-webkit-box;-webkit-line-clamp:4;-webkit-box-orient:vertical;overflow:hidden} .more:checked+.clamp{display:block} label[for^=more]{font-size:.82rem;color:#4a2273;cursor:pointer;text-decoration:underline}
 .att{font-style:italic;color:#666;font-size:.9rem} ul{margin:.3rem 0 0;padding-left:1.1rem} li{margin:.2rem 0;overflow-wrap:anywhere}
 .m{font-size:.72rem;border-radius:.3rem;padding:.05rem .4rem;margin-left:.3rem;white-space:nowrap} .upd{background:#d7ecff} .chk{background:#ffe0a8;font-weight:600}
 li.check-by-hand a{color:#a04a00} small{color:#777} footer{padding:1rem;color:#555;font-size:.85rem;text-align:center}
@@ -50,7 +51,6 @@ li.check-by-hand a{color:#a04a00} small{color:#777} footer{padding:1rem;color:#5
 </article>
 <article>
 <h3>Ammattikorkeakoulututkinnot korteissa</h3>
-<p class="att">Liite alkuperäisellä taululla: PDF &quot;Ammattikorkeakoulu-kortit-2 valmis&quot; (ei mukana tässä kopiossa)</p>
 <ul>
 <li class="ok"><a href="https://vanha.karelia.fi/korkeakoulustartti/wp-content/uploads/2020/09/Ammattikorkeakoulu-kortit-2_valmis.pdf">AMK-kortit</a></li>
 </ul>
@@ -75,7 +75,7 @@ li.check-by-hand a{color:#a04a00} small{color:#777} footer{padding:1rem;color:#5
 <article>
 <h3>Opintoseteli korkeakouluopintoihin</h3>
 <p class="card">opin.fi | Opintoseteli - Opin.fi</p>
-<p>”Opintoseteli on maksuväline, jolla voit maksaa suomalaisten korkeakoulujen avoimia opintoja. Opintosetelillä voit opiskella yhteensä enintään 30 opintopisteen edestä avoimia opintoja suomalaisissa ammattikorkeakouluissa ja yliopistoissa. Opintoseteli on voimassa kaksi vuotta siitä, kun yhteishaun kaikki tulokset ovat selvillä elokuussa. Voit käyttää sitä omaan tahtiisi – koko opintoseteliä ei tarvitse käyttää kerralla. Opintoseteli on opetus- ja kulttuuriministeriön määräaikainen kokeilu. Ensimmäiset setelit tulivat käyttöön vuonna 2026.”</p>
+<input type="checkbox" class="more" id="more7"><p class="clamp">”Opintoseteli on maksuväline, jolla voit maksaa suomalaisten korkeakoulujen avoimia opintoja. Opintosetelillä voit opiskella yhteensä enintään 30 opintopisteen edestä avoimia opintoja suomalaisissa ammattikorkeakouluissa ja yliopistoissa. Opintoseteli on voimassa kaksi vuotta siitä, kun yhteishaun kaikki tulokset ovat selvillä elokuussa. Voit käyttää sitä omaan tahtiisi – koko opintoseteliä ei tarvitse käyttää kerralla. Opintoseteli on opetus- ja kulttuuriministeriön määräaikainen kokeilu. Ensimmäiset setelit tulivat käyttöön vuonna 2026.”</p><label for="more7">näytä lisää / vähemmän</label>
 <ul>
 <li class="ok"><a href="https://opin.fi/fi/opintoseteli">opin.fi</a></li>
 <li class="ok"><a href="https://opin.fi/fi/opintoseteli">https://opin.fi/fi/opintoseteli</a></li>
@@ -108,9 +108,9 @@ li.check-by-hand a{color:#a04a00} small{color:#777} footer{padding:1rem;color:#5
 </article>
 <article>
 <h3>Yliopistokortit</h3>
-<p class="att">Liite alkuperäisellä taululla: PDF &quot;Yliopisto-kortit2020-2-1 valmis&quot; (ei mukana tässä kopiossa)</p>
 <ul>
 </ul>
+<p class="att"><a href="files/yliopisto-kortit.pdf">Kopio liitteestä (PDF, 23,2 Mt)</a></p>
 </article>
 <article>
 <h3>Kaikille avoimia ja maksuttomia valmennuskursseja yliopistoon hakeville</h3>
@@ -139,7 +139,7 @@ li.check-by-hand a{color:#a04a00} small{color:#777} footer{padding:1rem;color:#5
 </article>
 <article>
 <h3>Opintoseteli korkeakouluopintoihin</h3>
-<p>”Opintoseteli on maksuväline, jolla voit maksaa suomalaisten korkeakoulujen avoimia opintoja. Opintosetelillä voit opiskella yhteensä enintään 30 opintopisteen edestä avoimia opintoja suomalaisissa ammattikorkeakouluissa ja yliopistoissa. Opintoseteli on voimassa kaksi vuotta siitä, kun yhteishaun kaikki tulokset ovat selvillä elokuussa. Voit käyttää sitä omaan tahtiisi – koko opintoseteliä ei tarvitse käyttää kerralla. Opintoseteli on opetus- ja kulttuuriministeriön määräaikainen kokeilu. Ensimmäiset setelit tulivat käyttöön vuonna 2026.”</p>
+<input type="checkbox" class="more" id="more14"><p class="clamp">”Opintoseteli on maksuväline, jolla voit maksaa suomalaisten korkeakoulujen avoimia opintoja. Opintosetelillä voit opiskella yhteensä enintään 30 opintopisteen edestä avoimia opintoja suomalaisissa ammattikorkeakouluissa ja yliopistoissa. Opintoseteli on voimassa kaksi vuotta siitä, kun yhteishaun kaikki tulokset ovat selvillä elokuussa. Voit käyttää sitä omaan tahtiisi – koko opintoseteliä ei tarvitse käyttää kerralla. Opintoseteli on opetus- ja kulttuuriministeriön määräaikainen kokeilu. Ensimmäiset setelit tulivat käyttöön vuonna 2026.”</p><label for="more14">näytä lisää / vähemmän</label>
 <ul>
 <li class="ok"><a href="https://opin.fi/fi/opintoseteli">https://opin.fi/fi/opintoseteli</a></li>
 </ul>
@@ -494,9 +494,9 @@ li.check-by-hand a{color:#a04a00} small{color:#777} footer{padding:1rem;color:#5
 </article>
 <article>
 <h3>Ylioppilaskirjoitusten lukusuunnitelman pohjia</h3>
-<p class="att">Liite alkuperäisellä taululla: PDF &quot;jaksokalenteri-5&quot; (ei mukana tässä kopiossa)</p>
 <ul>
 </ul>
+<p class="att"><a href="files/jaksokalenteri.pdf">Kopio liitteestä (PDF, 1,4 Mt)</a></p>
 </article>
 <article>
 <h3>Taito- ja taideaineiden ylioppilaskokeet (S2029 lähtien)</h3>
@@ -537,9 +537,9 @@ li.check-by-hand a{color:#a04a00} small{color:#777} footer{padding:1rem;color:#5
 </article>
 <article>
 <h3>Lukusuunnitelmapohja</h3>
-<p class="att">Liite alkuperäisellä taululla: PDF &quot;Lukusuunnitelmapohja&quot; (ei mukana tässä kopiossa)</p>
 <ul>
 </ul>
+<p class="att"><a href="files/lukusuunnitelmapohja.pdf">Kopio liitteestä (PDF, 1,1 Mt)</a></p>
 </article>
 </div></section>
 <section id="s6" style="--hue:456"><h2>Kansainvälisyys <small>5</small></h2><div class="cards">
@@ -617,7 +617,7 @@ li.check-by-hand a{color:#a04a00} small{color:#777} footer{padding:1rem;color:#5
 <article>
 <h3>Omaväylä-kuntoutus</h3>
 <p class="card">kela.fi | Oma väylä-kuntoutus</p>
-<p>”Oma väylä -kuntoutus on tarkoitettu 16-29-vuotiaille, joilla on autismikirjon häiriö ilman kognitiivisen kehityksen häiriötä (Aspergerin oireyhtymä) tai aktiivisuuden ja tarkkaavuuden häiriö (ADHD tai ADD). Kuntoutuksen tavoitteena on vahvistaa opiskelu- ja työelämätaitoja, arjen hallintaa sekä sosiaalisia taitoja. Kuntoutus on maksuton.”</p>
+<input type="checkbox" class="more" id="more72"><p class="clamp">”Oma väylä -kuntoutus on tarkoitettu 16-29-vuotiaille, joilla on autismikirjon häiriö ilman kognitiivisen kehityksen häiriötä (Aspergerin oireyhtymä) tai aktiivisuuden ja tarkkaavuuden häiriö (ADHD tai ADD). Kuntoutuksen tavoitteena on vahvistaa opiskelu- ja työelämätaitoja, arjen hallintaa sekä sosiaalisia taitoja. Kuntoutus on maksuton.”</p><label for="more72">näytä lisää / vähemmän</label>
 <ul>
 <li class="ok"><a href="https://www.kela.fi/oma-vayla-kuntoutus">kela.fi</a></li>
 </ul>
@@ -678,7 +678,7 @@ li.check-by-hand a{color:#a04a00} small{color:#777} footer{padding:1rem;color:#5
 <article>
 <h3>Opintoseteli</h3>
 <p class="card">opin.fi | Opintoseteli - Opin.fi</p>
-<p>”Opintoseteli on maksuväline, jolla voit maksaa suomalaisten korkeakoulujen avoimia opintoja. Opintosetelillä voit opiskella yhteensä enintään 30 opintopisteen edestä avoimia opintoja suomalaisissa ammattikorkeakouluissa ja yliopistoissa. Opintoseteli on voimassa kaksi vuotta siitä, kun yhteishaun kaikki tulokset ovat selvillä elokuussa. Voit käyttää sitä omaan tahtiisi – koko opintoseteliä ei tarvitse käyttää kerralla. Opintoseteli on opetus- ja kulttuuriministeriön määräaikainen kokeilu. Ensimmäiset setelit tulevat käyttöön vuonna 2026.”</p>
+<input type="checkbox" class="more" id="more80"><p class="clamp">”Opintoseteli on maksuväline, jolla voit maksaa suomalaisten korkeakoulujen avoimia opintoja. Opintosetelillä voit opiskella yhteensä enintään 30 opintopisteen edestä avoimia opintoja suomalaisissa ammattikorkeakouluissa ja yliopistoissa. Opintoseteli on voimassa kaksi vuotta siitä, kun yhteishaun kaikki tulokset ovat selvillä elokuussa. Voit käyttää sitä omaan tahtiisi – koko opintoseteliä ei tarvitse käyttää kerralla. Opintoseteli on opetus- ja kulttuuriministeriön määräaikainen kokeilu. Ensimmäiset setelit tulevat käyttöön vuonna 2026.”</p><label for="more80">näytä lisää / vähemmän</label>
 <ul>
 <li class="ok"><a href="https://opin.fi/fi/opintoseteli">opin.fi</a></li>
 <li class="ok"><a href="https://opin.fi/fi/opintoseteli">https://opin.fi/fi/opintoseteli</a></li>
@@ -724,5 +724,5 @@ li.check-by-hand a{color:#a04a00} small{color:#777} footer{padding:1rem;color:#5
 </article>
 </div></section>
 </main>
-<footer>Kopio Padlet-taulusta https://padlet.com/nheikkin/jatko-opinnot-pahkinankuoressa-qbzj0h0d1idg0z53, otettu 4.12.2026. Linkit tarkistettu 4.12.2026: 122 toimii, 13 päivitetty, 14 tarkistettava käsin (merkitty sivulla). Kuvat: taulun omat liitteet (8), pienennetty. Muut liitteet (PDF-tiedostot ja videot) ovat vain alkuperäisellä taululla.</footer>
+<footer>Kopio Padlet-taulusta https://padlet.com/nheikkin/jatko-opinnot-pahkinankuoressa-qbzj0h0d1idg0z53, otettu 4.12.2026. Linkit tarkistettu 4.12.2026: 122 toimii, 13 päivitetty, 14 tarkistettava käsin (merkitty sivulla). Kuvat: taulun omat liitteet (8), pienennetty. Taulun PDF-liitteistä on kopio (4); videot ovat vain alkuperäisellä taululla.</footer>
 </body></html>
