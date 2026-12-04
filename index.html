@@ -2,27 +2,36 @@
 <html lang="fi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Jatko-opinnot pähkinänkuoressa</title>
 <style>
-body{font:16px/1.5 system-ui,sans-serif;margin:0;color:#1d1b20;background:#faf7fc}
-header{background:#5b2a86;color:#fff;padding:1.2rem 1rem} header h1{margin:0 0 .3rem} header p{margin:0;opacity:.9}
-nav{display:flex;flex-wrap:wrap;gap:.4rem;padding:.8rem 1rem;background:#eadcf5;position:sticky;top:0}
-nav a{background:#fff;border-radius:1rem;padding:.2rem .7rem;text-decoration:none;color:#5b2a86;font-size:.9rem}
-main{max-width:70rem;margin:0 auto;padding:0 1rem 3rem} section h2{border-bottom:3px solid #5b2a86;padding-bottom:.2rem;margin-top:2rem}
-section{} .grid{} article{background:#fff;border-radius:.6rem;padding:.7rem 1rem;margin:.8rem 0;box-shadow:0 1px 3px #0002}
-article h3{margin:.1rem 0 .3rem;font-size:1.05rem} .card{color:#555;font-size:.9rem;margin:.2rem 0} article p{margin:.25rem 0}
-.att{font-style:italic;color:#666} ul{margin:.3rem 0;padding-left:1.2rem} li{margin:.15rem 0;word-break:break-word}
-.m{font-size:.72rem;border-radius:.3rem;padding:.05rem .4rem;margin-left:.3rem} .upd{background:#d7ecff} .chk{background:#ffe0a8;font-weight:600}
-li.check-by-hand a{color:#a04a00} small{color:#777} footer{padding:1rem;color:#555;font-size:.85rem}
+:root{--bg:#f4f1f8;--ink:#1d1b20}
+*{box-sizing:border-box} body{font:16px/1.5 system-ui,sans-serif;margin:0;color:var(--ink);background:var(--bg)}
+header{background:#4a2273;color:#fff;padding:1.4rem 1rem 1.2rem} header h1{margin:0 0 .3rem;font-size:1.6rem} header p{margin:0;opacity:.9}
+nav{display:flex;gap:.4rem;padding:.6rem 1rem;background:#e6d9f2;position:sticky;top:0;z-index:5;overflow-x:auto;flex-wrap:nowrap;box-shadow:0 2px 4px #0002}
+nav a{white-space:nowrap;background:#fff;border-radius:1rem;padding:.25rem .8rem;text-decoration:none;color:#4a2273;font-size:.9rem;border:2px solid hsl(var(--h),55%,60%)}
+main{max-width:80rem;margin:0 auto;padding:0 1rem 3rem}
+section{margin-top:1.6rem;scroll-margin-top:3.5rem}
+section h2{margin:0 0 .6rem;padding:.5rem .9rem;border-radius:.5rem;background:hsl(var(--hue),45%,32%);color:#fff;font-size:1.15rem} section h2 small{font-weight:400;opacity:.8;margin-left:.4rem}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,17rem),1fr));gap:.8rem;align-items:start}
+article{background:#fff;border-radius:.6rem;overflow:hidden;box-shadow:0 1px 3px #0003;padding:0 .9rem .7rem;border-top:4px solid hsl(var(--hue),50%,55%)}
+article.needs-check{border-left:5px solid #e08a00}
+article img{display:block;width:calc(100% + 1.8rem);margin:0 -.9rem .5rem;height:11rem;object-fit:cover;background:#ddd}
+article h3{margin:.7rem 0 .3rem;font-size:1.02rem;line-height:1.3;overflow-wrap:anywhere} article img+h3{margin-top:.2rem}
+.card{color:#555;font-size:.88rem;margin:.2rem 0} article p{margin:.25rem 0;overflow-wrap:anywhere}
+.att{font-style:italic;color:#666;font-size:.9rem} ul{margin:.3rem 0 0;padding-left:1.1rem} li{margin:.2rem 0;overflow-wrap:anywhere}
+.m{font-size:.72rem;border-radius:.3rem;padding:.05rem .4rem;margin-left:.3rem;white-space:nowrap} .upd{background:#d7ecff} .chk{background:#ffe0a8;font-weight:600}
+li.check-by-hand a{color:#a04a00} small{color:#777} footer{padding:1rem;color:#555;font-size:.85rem;text-align:center}
+@media(max-width:520px){header h1{font-size:1.3rem} article img{height:9rem}}
 </style></head><body>
 <header><h1>Jatko-opinnot pähkinänkuoressa</h1><p>Follow Your Dreams ❤️ (sivuston koonti Nina Heikkinen), päivitetty 5/2026. Koonnut: Nina.</p></header>
-<nav><a href="#s0">Ammattikorkeakoulu</a><a href="#s1">Yliopisto</a><a href="#s2">Eri alojen sivustoja</a><a href="#s3">Urasuunnittelu</a><a href="#s4">Pääsyrajat ja tilastot</a><a href="#s5">Ylioppilaskirjoitukset ja opiskelutaidot</a><a href="#s6">Kansainvälisyys</a><a href="#s7">Oma hyvinvointi</a><a href="#s8">Koulutushakuja</a><a href="#s9">Opiskelijan etuudet ja asuminen</a><a href="#s10">Työnhaku</a></nav>
+<nav><a href="#s0" style="--h:270">Ammattikorkeakoulu</a><a href="#s1" style="--h:301">Yliopisto</a><a href="#s2" style="--h:332">Eri alojen sivustoja</a><a href="#s3" style="--h:363">Urasuunnittelu</a><a href="#s4" style="--h:394">Pääsyrajat ja tilastot</a><a href="#s5" style="--h:425">Ylioppilaskirjoitukset ja opiskelutaidot</a><a href="#s6" style="--h:456">Kansainvälisyys</a><a href="#s7" style="--h:487">Oma hyvinvointi</a><a href="#s8" style="--h:518">Koulutushakuja</a><a href="#s9" style="--h:549">Opiskelijan etuudet ja asuminen</a><a href="#s10" style="--h:580">Työnhaku</a></nav>
 <main>
-<section id="s0"><h2>Ammattikorkeakoulu</h2>
+<section id="s0" style="--hue:270"><h2>Ammattikorkeakoulu <small>7</small></h2><div class="cards">
 <article>
+<img src="img/arene.jpg" alt="Messuosasto, jossa pinotuissa laatikoissa on QR-koodeja" loading="lazy">
 <h3>Arene, ammattikorkeakoulut</h3>
-<p class="att">Liite alkuperäisellä taululla: image (ei mukana tässä kopiossa)</p>
 <ul>
 <li class="updated"><a href="https://arene.fi/arene/ammattikorkeakoulut/">https://www.arene.fi/ammattikorkeakoulut/</a> <span class="m upd">päivitetty</span> <small>(taululla: https://www.arene.fi/ammattikorkeakoulut/)</small></li>
-</ul></article>
+</ul>
+</article>
 <article>
 <h3>Ammattikorkeakoulun eri alojen koulutustarjonta</h3>
 <p class="card">ammattikorkeakouluopinnot.fi | Ammattikorkeakouluopinnot - ammattikorkeakoulut Suomessa, amk opiskelu</p>
@@ -30,33 +39,39 @@ li.check-by-hand a{color:#a04a00} small{color:#777} footer{padding:1rem;color:#5
 <li class="ok"><a href="https://www.ammattikorkeakouluopinnot.fi/">ammattikorkeakouluopinnot.fi</a></li>
 <li class="ok"><a href="https://www.ammattikorkeakouluun.fi/koulutukset/">https://www.ammattikorkeakouluun.fi/koulutukset/</a></li>
 <li class="ok"><a href="https://www.ammattikorkeakouluopinnot.fi/">https://www.ammattikorkeakouluopinnot.fi/</a></li>
-</ul></article>
+</ul>
+</article>
 <article>
 <h3>Ammattikorkeakoulujen todistusvalinta</h3>
 <p class="card">Ammattikorkeakouluun.fi</p>
 <ul>
 <li class="ok"><a href="https://www.ammattikorkeakouluun.fi/hakijalle/valintatavat/todistusvalinta/">https://www.ammattikorkeakouluun.fi/hakijalle/valintatavat/todistusvalinta/</a></li>
-</ul></article>
+</ul>
+</article>
 <article>
 <h3>Ammattikorkeakoulututkinnot korteissa</h3>
 <p class="att">Liite alkuperäisellä taululla: PDF &quot;Ammattikorkeakoulu-kortit-2 valmis&quot; (ei mukana tässä kopiossa)</p>
 <ul>
 <li class="ok"><a href="https://vanha.karelia.fi/korkeakoulustartti/wp-content/uploads/2020/09/Ammattikorkeakoulu-kortit-2_valmis.pdf">AMK-kortit</a></li>
-</ul></article>
+</ul>
+<p class="att"><a href="files/amk-kortit.pdf">Kopio liitteestä (PDF, 10,1 Mt)</a></p>
+</article>
 <article>
 <h3>https://www.ammattikorkeakouluun.fi/</h3>
 <p class="card">ammattikorkeakouluun.fi | Tervetuloa ammattikorkeakouluun! Mitä sinä haluaisit opiskella?</p>
 <ul>
 <li class="ok"><a href="https://www.ammattikorkeakouluun.fi/">ammattikorkeakouluun.fi</a></li>
 <li class="ok"><a href="https://www.ammattikorkeakouluun.fi/">https://www.ammattikorkeakouluun.fi/</a></li>
-</ul></article>
+</ul>
+</article>
 <article>
 <h3>Avointen korkeakoulujen tarjonta</h3>
 <p class="card">opin.fi | Avaa ajattelusi - Opin.fi</p>
 <ul>
 <li class="ok"><a href="https://opin.fi/fi/">opin.fi</a></li>
 <li class="ok"><a href="https://opin.fi/fi/">https://opin.fi</a></li>
-</ul></article>
+</ul>
+</article>
 <article>
 <h3>Opintoseteli korkeakouluopintoihin</h3>
 <p class="card">opin.fi | Opintoseteli - Opin.fi</p>
@@ -64,20 +79,23 @@ li.check-by-hand a{color:#a04a00} small{color:#777} footer{padding:1rem;color:#5
 <ul>
 <li class="ok"><a href="https://opin.fi/fi/opintoseteli">opin.fi</a></li>
 <li class="ok"><a href="https://opin.fi/fi/opintoseteli">https://opin.fi/fi/opintoseteli</a></li>
-</ul></article>
-</section>
-<section id="s1"><h2>Yliopisto</h2>
+</ul>
+</article>
+</div></section>
+<section id="s1" style="--hue:301"><h2>Yliopisto <small>7</small></h2><div class="cards">
 <article>
+<img src="img/konekilta.jpg" alt="Punainen vanha paloauto kadulla" loading="lazy">
 <h3>Konekillan ajoneuvo</h3>
-<p class="att">Liite alkuperäisellä taululla: image (ei mukana tässä kopiossa)</p>
 <ul>
-</ul></article>
+</ul>
+</article>
 <article>
 <h3>Yliopistovalinnat.fi (erityisesti yliopistojen todistusvalintaan ja valintakokeisiin liittyvää tietoa)</h3>
 <p class="card">yliopistovalinnat.fi | Etusivu - Yliopistovalinnat.fi</p>
 <ul>
 <li class="ok"><a href="https://yliopistovalinnat.fi/?fbclid=IwAR1T_gdQoW-F-bTp7wWB-hm13Z83nCFqv3Hd9lV9lN27JYMV7b7ORpYeNwM">yliopistovalinnat.fi</a></li>
-</ul></article>
+</ul>
+</article>
 <article>
 <h3>Yliopistotutkinnot</h3>
 <p class="card">yliopistokoulutus.fi | Yliopistokoulutus - yliopistot ja korkeakoulut Suomessa</p>
@@ -86,12 +104,14 @@ li.check-by-hand a{color:#a04a00} small{color:#777} footer{padding:1rem;color:#5
 <li class="ok"><a href="https://www.yliopistokoulutus.fi/">yliopistokoulutus.fi</a></li>
 <li class="ok"><a href="https://opintopolku.fi/konfo/fi/sivu/mita-yliopistossa-voi-opiskella">https://opintopolku.fi/wp/yliopisto/mita-yliopistossa-voi-opiskella/</a></li>
 <li class="ok"><a href="https://www.yliopistokoulutus.fi/">https://www.yliopistokoulutus.fi/</a></li>
-</ul></article>
+</ul>
+</article>
 <article>
 <h3>Yliopistokortit</h3>
 <p class="att">Liite alkuperäisellä taululla: PDF &quot;Yliopisto-kortit2020-2-1 valmis&quot; (ei mukana tässä kopiossa)</p>
 <ul>
-</ul></article>
+</ul>
+</article>
 <article>
 <h3>Kaikille avoimia ja maksuttomia valmennuskursseja yliopistoon hakeville</h3>
 <p class="card">varjovalmennus.fi</p>
@@ -107,35 +127,40 @@ li.check-by-hand a{color:#a04a00} small{color:#777} footer{padding:1rem;color:#5
 <p>Arkkitehtuuri ja maisema-arkkitehtuuri</p>
 <ul>
 <li class="ok"><a href="https://varjovalmennus.fi/">varjovalmennus.fi</a></li>
-</ul></article>
+</ul>
+</article>
 <article>
 <h3>Avointen korkeakoulujen tarjonta</h3>
 <p class="card">opin.fi | Avaa ajattelusi - Opin.fi</p>
 <ul>
 <li class="ok"><a href="https://opin.fi/fi/">opin.fi</a></li>
 <li class="ok"><a href="https://opin.fi/fi/">https://opin.fi/</a></li>
-</ul></article>
+</ul>
+</article>
 <article>
 <h3>Opintoseteli korkeakouluopintoihin</h3>
 <p>”Opintoseteli on maksuväline, jolla voit maksaa suomalaisten korkeakoulujen avoimia opintoja. Opintosetelillä voit opiskella yhteensä enintään 30 opintopisteen edestä avoimia opintoja suomalaisissa ammattikorkeakouluissa ja yliopistoissa. Opintoseteli on voimassa kaksi vuotta siitä, kun yhteishaun kaikki tulokset ovat selvillä elokuussa. Voit käyttää sitä omaan tahtiisi – koko opintoseteliä ei tarvitse käyttää kerralla. Opintoseteli on opetus- ja kulttuuriministeriön määräaikainen kokeilu. Ensimmäiset setelit tulivat käyttöön vuonna 2026.”</p>
 <ul>
 <li class="ok"><a href="https://opin.fi/fi/opintoseteli">https://opin.fi/fi/opintoseteli</a></li>
-</ul></article>
-</section>
-<section id="s2"><h2>Eri alojen sivustoja</h2>
+</ul>
+</article>
+</div></section>
+<section id="s2" style="--hue:332"><h2>Eri alojen sivustoja <small>20</small></h2><div class="cards">
 <article>
 <h3>Taideyliopistot</h3>
 <p class="card">uniarts.fi | Taideyliopisto | Taiteen ylintä koulutusta Suomessa</p>
 <ul>
 <li class="ok"><a href="https://www.uniarts.fi/">uniarts.fi</a></li>
-</ul></article>
+</ul>
+</article>
 <article>
 <h3>Maksuttomia valmennuskursseja eri aloille</h3>
 <p class="card">varjovalmennus.fi</p>
 <ul>
 <li class="ok"><a href="https://varjovalmennus.fi/">varjovalmennus.fi</a></li>
-</ul></article>
-<article>
+</ul>
+</article>
+<article class="needs-check">
 <h3>Teknologia-alan korkeakoulut</h3>
 <p class="card">mytech.fi | Korkeakoulut</p>
 <p>Korkeakoulut:</p>
@@ -145,7 +170,8 @@ li.check-by-hand a{color:#a04a00} small{color:#777} footer{padding:1rem;color:#5
 <li class="updated"><a href="https://mytech.fi/koulutus/korkeakoulut/">https://www.mytech.fi/korkeakoulut/</a> <span class="m upd">päivitetty</span> <small>(taululla: https://www.mytech.fi/korkeakoulut/)</small></li>
 <li class="check-by-hand"><a href="https://mytech.fi/tulevaisuuden_teknologiat/?fbclid=IwAR1SCxpxSYkuOlF5e2ixk6n4fl5ELTeLT41p2Jxc4lgj6KkC43hvRo0hsnA">Tulevaisuuden teknologiat -videoita</a> <span class="m chk">tarkista käsin</span></li>
 <li class="updated"><a href="https://mytech.fi/tietoa-teknologia-alasta/uratarinat/">https://www.mytech.fi/uratarinat</a> <span class="m upd">päivitetty</span> <small>(taululla: https://www.mytech.fi/uratarinat)</small></li>
-</ul></article>
+</ul>
+</article>
 <article>
 <h3>Oikeustieteet</h3>
 <p class="card">oikeustieteet.fi | Tietoa oikeustieteellisen alan yhteisvalinnasta | Oikeustieteet.fi</p>
@@ -153,92 +179,107 @@ li.check-by-hand a{color:#a04a00} small{color:#777} footer{padding:1rem;color:#5
 <li class="ok"><a href="https://oikeustieteet.fi/">oikeustieteet.fi</a></li>
 <li class="ok"><a href="https://www.oikeustieteet.fi/">https://www.oikeustieteet.fi/</a></li>
 <li class="updated"><a href="https://sway.cloud.microsoft/qpuqdNSPA2C2M7wq?accessible=true&amp;fbclid=IwAR3DVUTis37U1RBHtcBsUCNTTvXnC17jb7jLaSAJI75HT0zBRfyBeErcjMQ">Minustako oikeustieteilijä -testi</a> <span class="m upd">päivitetty</span> <small>(taululla: https://sway.office.com/qpuqdNSPA2C2M7wq?accessible=true&amp;fbclid=IwAR3DVUTis37U1RBHtcBsUCNTTvXnC17jb7jLaSAJI75HT0zBRfyBeErcjMQ)</small></li>
-</ul></article>
+</ul>
+</article>
 <article>
 <h3>Maanpuolustusala ja Poliisiammattikorkeakoulu</h3>
 <p>Maanpuolustusala, Poliisiammattikorkeakoulun valintakoe:</p>
 <ul>
 <li class="ok"><a href="https://upseeriksi.fi/etusivu">https://upseeriksi.fi/etusivu</a></li>
 <li class="ok"><a href="https://polamk.fi/valintakoe">https://polamk.fi/valintakoe</a></li>
-</ul></article>
+</ul>
+</article>
 <article>
 <h3>Diplomi-insinööri-koulutus</h3>
 <p>(Yhteisvalinta arkkitehtialan kanssa)</p>
 <ul>
 <li class="ok"><a href="https://dia.fi/">https://dia.fi/</a></li>
-</ul></article>
+</ul>
+</article>
 <article>
 <h3>Eri kouluasteiden varhaiskasvatusalan sivusto</h3>
 <p class="card">opiskelevarhaiskasvatusta.fi | Opiskelevarhaiskasvatusta.fi – Varhaiskasvatusalan opintoportaali</p>
 <ul>
 <li class="ok"><a href="https://www.opiskelevarhaiskasvatusta.fi/">opiskelevarhaiskasvatusta.fi</a></li>
 <li class="ok"><a href="https://www.opiskelevarhaiskasvatusta.fi/">https://www.opiskelevarhaiskasvatusta.fi/</a></li>
-</ul></article>
+</ul>
+</article>
 <article>
 <h3>Kasvatusalan valintayhteistyöverkosto</h3>
 <p class="card">helsinki.fi | Soveltuvuuskoe | Kasvatusalan valintayhteistyöverkosto | Helsingin yliopisto</p>
 <ul>
 <li class="ok"><a href="https://www.helsinki.fi/fi/verkostot/kasvatusalan-valintayhteistyoverkosto/soveltuvuuskoe">helsinki.fi</a></li>
 <li class="ok"><a href="https://www.helsinki.fi/fi/verkostot/kasvatusalan-valintayhteistyoverkosto/soveltuvuuskoe">https://www.helsinki.fi/fi/verkostot/kasvatusalan-valintayhteistyoverkosto/soveltuvuuskoe</a></li>
-</ul></article>
-<article>
+</ul>
+</article>
+<article class="needs-check">
 <h3>Psykologian ja logopedian valintayhteistyö</h3>
 <ul>
 <li class="check-by-hand"><a href="https://www2.helsinki.fi/fi/verkostot/psykologian-ja-logopedian-valintakoeyhteistyo">https://www2.helsinki.fi/fi/verkostot/psykologian-ja-logopedian-valintakoeyhteistyo</a> <span class="m chk">tarkista käsin</span></li>
-</ul></article>
+</ul>
+</article>
 <article>
 <h3>Pelialan koulutukset</h3>
 <ul>
 <li class="ok"><a href="https://neogames.fi/education/">https://neogames.fi/education/</a></li>
-</ul></article>
+</ul>
+</article>
 <article>
 <h3>Tekstiili- ja muotiala</h3>
 <ul>
 <li class="ok"><a href="https://www.stjm.fi/tekstiilialalle/">https://www.stjm.fi/tekstiilialalle/</a></li>
-</ul></article>
+</ul>
+</article>
 <article>
 <h3>Metsätieteet</h3>
 <p class="card">loimu.fi | Metsätieteet</p>
 <ul>
 <li class="ok"><a href="https://www.loimu.fi/tyo-ja-ura/valmistuville/tyollistyminen-ja-uravaihtoehdot/metsatieteet/">loimu.fi</a></li>
 <li class="ok"><a href="https://opintopolku.fi/konfo/fi/haku/mets%C3%A4tieteet?order=desc&amp;size=20&amp;sort=score">Metsätieteet Opintopolussa</a></li>
-</ul></article>
-<article>
+</ul>
+</article>
+<article class="needs-check">
 <h3>Hive-koodikoulu, maksuton</h3>
 <ul>
 <li class="check-by-hand"><a href="https://www.hive.fi/en/">https://www.hive.fi/en/</a> <span class="m chk">tarkista käsin</span></li>
-</ul></article>
+</ul>
+</article>
 <article>
 <h3>Kauppatieteet</h3>
 <ul>
 <li class="ok"><a href="https://www.kauppatieteet.fi/">https://www.kauppatieteet.fi/</a></li>
 <li class="ok"><a href="https://www.ekonomit.fi/">https://www.ekonomit.fi/</a></li>
-</ul></article>
+</ul>
+</article>
 <article>
 <h3>Psykologiliitto ja alan koulutukset</h3>
 <p>Painopistealueet eri yliopistoissa psykologian opintojen osalta</p>
 <ul>
 <li class="ok"><a href="https://www.psyli.fi/psykologin-tyo-ja-koulutus/koulutus/peruskoulutus/">https://www.psyli.fi/psykologin-tyo-ja-koulutus/koulutus/peruskoulutus/</a></li>
 <li class="ok"><a href="https://valmennuskeskus.fi/psykologian-valmennuskurssi/psykologian-opiskelu-ja-tyoelama/?fbclid=IwZXh0bgNhZW0CMTEAAR1jVe2T01OGcfEzkf90Gra1uNvjpCpecEm-dZYNn91HpZr6-g_C9TWnTWQ_aem_qpLCb4s6zOWVCWA5EwsmVg">Painopistealueet eri yliopistoissa psykologian opintojen osalta</a></li>
-</ul></article>
+</ul>
+</article>
 <article>
 <h3>Lääketieteelliset.fi</h3>
 <ul>
 <li class="ok"><a href="https://www.laaketieteelliset.fi/">https://www.laaketieteelliset.fi/</a></li>
-</ul></article>
+</ul>
+</article>
 <article>
 <h3>Arkkitehtiala</h3>
 <p class="card">dia.fi | Diplomi-insinööri- ja arkkitehtikoulutuksen yhteisvalinta - DIA</p>
 <ul>
 <li class="ok"><a href="https://dia.fi/">dia.fi</a></li>
 <li class="ok"><a href="https://dia.fi/">https://dia.fi/</a></li>
-</ul></article>
-<article>
+</ul>
+</article>
+<article class="needs-check">
 <h3>Farmasia</h3>
 <p class="card">farmasialiitto.fi | Tietoa opiskelusta - Farmasialiitto</p>
 <ul>
 <li class="check-by-hand"><a href="https://www.farmasialiitto.fi/tietoa-farmasian-alasta/opiskelemaan-farmasiaa.html">farmasialiitto.fi</a> <span class="m chk">tarkista käsin</span></li>
-</ul></article>
+</ul>
+</article>
 <article>
 <h3>Opettajaksi</h3>
 <p class="card">sool.fi | Opettajaksi</p>
@@ -246,36 +287,41 @@ li.check-by-hand a{color:#a04a00} small{color:#777} footer{padding:1rem;color:#5
 <ul>
 <li class="ok"><a href="https://www.sool.fi/opettajaksi/">sool.fi</a></li>
 <li class="ok"><a href="https://www.utu.fi/fi/yliopisto/kasvatustieteiden-tiedekunta/opettajaksi?fbclid=IwAR1TRTd6e2KeVK2UUhjAAFyGLTWmpIz9pkm0QBQrmsitGPhwHHixK7NrAkY">Turun yliopisto</a></li>
-</ul></article>
+</ul>
+</article>
 <article>
 <h3>Rakennusalalle.fi</h3>
 <p class="card">rakennusalalle.fi | Rakennusalalle - Rakenna tulevaisuutta</p>
 <ul>
 <li class="ok"><a href="https://rakennusalalle.fi/">rakennusalalle.fi</a></li>
-</ul></article>
-</section>
-<section id="s3"><h2>Urasuunnittelu</h2>
+</ul>
+</article>
+</div></section>
+<section id="s3" style="--hue:363"><h2>Urasuunnittelu <small>13</small></h2><div class="cards">
 <article>
 <h3>Osaamispolku</h3>
 <p class="card">osaamispolku.fi | Osaamispolku</p>
 <p>Sivusto auttaa suunnittelemaan koulutus- ja urapolkuasi.</p>
 <ul>
 <li class="ok"><a href="https://osaamispolku.fi/fi">osaamispolku.fi</a></li>
-</ul></article>
+</ul>
+</article>
 <article>
 <h3>Lukion jälkeen</h3>
 <p class="card">sway.office.com | Lukion jälkeen</p>
 <p>Susanna Lindgrenin kooste lukion jälkeisistä opinnoista</p>
 <ul>
 <li class="updated"><a href="https://sway.cloud.microsoft/1y3QAuXsSi1qGKSI?ref=Link&amp;fbclid=IwAR0tWt4F2mwIpZhaGj9QczZIqM-_tBNvw1SGXd2x1FC7psasgd7gHko-p4U">sway.office.com</a> <span class="m upd">päivitetty</span> <small>(taululla: https://sway.office.com/1y3QAuXsSi1qGKSI?ref=Link&amp;fbclid=IwAR0tWt4F2mwIpZhaGj9QczZIqM-_tBNvw1SGXd2x1FC7psasgd7gHko-p4U)</small></li>
-</ul></article>
+</ul>
+</article>
 <article>
 <h3>Töissä.fi, mihin eri aloilta sijoitutaan?</h3>
 <p class="card">toissa.fi | korkeakouluista valmistuneet työelämässä</p>
 <ul>
 <li class="ok"><a href="https://toissa.fi/">toissa.fi</a></li>
 <li class="ok"><a href="https://toissa.fi/">https://toissa.fi/</a></li>
-</ul></article>
+</ul>
+</article>
 <article>
 <h3>Avoin yliopisto ja AMK</h3>
 <p>Avoimet yliopisto-opinnot</p>
@@ -283,20 +329,23 @@ li.check-by-hand a{color:#a04a00} small{color:#777} footer{padding:1rem;color:#5
 <ul>
 <li class="ok"><a href="https://opintopolku.fi/konfo/fi/sivu/avoin-yliopisto">https://opintopolku.fi/konfo/fi/sivu/avoin-yliopisto</a></li>
 <li class="ok"><a href="https://opintopolku.fi/konfo/fi/sivu/avoin-ammattikorkeakoulu">https://opintopolku.fi/konfo/fi/sivu/avoin-ammattikorkeakoulu</a></li>
-</ul></article>
+</ul>
+</article>
 <article>
 <h3>Kansanopistot ja kurssit</h3>
 <p>Koulutukset ja kurssit</p>
 <ul>
 <li class="ok"><a href="https://www.kansanopistot.fi/">https://www.kansanopistot.fi/</a></li>
 <li class="ok"><a href="http://www.kurssihaku.fi/showpage.action?locale=fi">http://www.kurssihaku.fi/showpage.action?locale=fi</a></li>
-</ul></article>
+</ul>
+</article>
 <article>
 <h3>Lukion ainevalinnat urasuunnittelun näkökulmasta</h3>
 <ul>
 <li class="ok"><a href="https://blog.edu.turku.fi/opo/lukion-ainevalinta/">https://blog.edu.turku.fi/opo/lukion-ainevalinta/</a></li>
-</ul></article>
-<article>
+</ul>
+</article>
+<article class="needs-check">
 <h3>AMMATILLINEN KOULUTUS</h3>
 <p class="card">opintopolku.fi | Ammatillinen koulutus</p>
 <p>Ammatilliset perustutkinnot, Opetushallitus</p>
@@ -312,8 +361,9 @@ li.check-by-hand a{color:#a04a00} small{color:#777} footer{padding:1rem;color:#5
 <li class="ok"><a href="https://www.ruutu.fi/video/4339253?fbclid=IwAR0whL7Ea7Wne3EEtu0ztpwNpeOvIKHKwcBHUYeffR5KUp7PtMQpqaAMi8Y">Amispäiväkirjat, videoita</a></li>
 <li class="ok"><a href="https://youtube.com/playlist?list=PL80dRI-A4loks15n0mNB2LYKWgTXJKTHk">100 ammattiosaajaa, videot</a></li>
 <li class="ok"><a href="http://www.vaylatauki.fi/">Väylät auki</a></li>
-</ul></article>
-<article>
+</ul>
+</article>
+<article class="needs-check">
 <h3>Ammatinvalintatestejä ym. materiaalia</h3>
 <p class="card">palaset-paikalleen.karelia.fi | Palaset paikalleen -korkeakoulupeli</p>
 <p>Studentumin ammatinvalintatesti</p>
@@ -327,89 +377,103 @@ li.check-by-hand a{color:#a04a00} small{color:#777} footer{padding:1rem;color:#5
 <li class="updated"><a href="https://mytech.fi/tietoa-teknologia-alasta/uratarinat/">https://www.mytech.fi/uratarinat</a> <span class="m upd">päivitetty</span> <small>(taululla: https://www.mytech.fi/uratarinat)</small></li>
 <li class="check-by-hand"><a href="https://www.espoo.fi/fi/espoonlahden-lukio/opinto-ohjaus-ja-ryhmanohjaus#uratarinoita-35494">https://www.espoo.fi/fi/espoonlahden-lukio/opinto-ohjaus-ja-ryhmanohjaus#uratarinoita-35494</a> <span class="m chk">tarkista käsin</span></li>
 <li class="ok"><a href="http://cases.zef.fi/oulu/">Oulun yliopiston uraohjaustesti</a></li>
-</ul></article>
+</ul>
+</article>
 <article>
 <h3>Korkeakouluun.blogspot.com</h3>
 <ul>
 <li class="ok"><a href="https://korkeakouluun.blogspot.com/?m=1">https://korkeakouluun.blogspot.com/?m=1</a></li>
-</ul></article>
+</ul>
+</article>
 <article>
 <h3>Ammattitieto-sivusto</h3>
 <p class="card">tyomarkkinatori.fi | Ammattitieto</p>
 <ul>
 <li class="ok"><a href="https://tyomarkkinatori.fi/henkiloasiakkaat/ammattitieto">tyomarkkinatori.fi</a></li>
 <li class="ok"><a href="https://tyomarkkinatori.fi/henkiloasiakkaat/ammattitieto">https://tyomarkkinatori.fi/henkiloasiakkaat/ammattitieto</a></li>
-</ul></article>
+</ul>
+</article>
 <article>
 <h3>Foreammatti (tietoa ammateista ja tutkinnoista)</h3>
 <ul>
 <li class="ok"><a href="https://www.foreammatti.fi/">https://www.foreammatti.fi/</a></li>
-</ul></article>
+</ul>
+</article>
 <article>
 <h3>Opopassi</h3>
 <ul>
 <li class="ok"><a href="https://www.opopassi.com/">https://www.opopassi.com/</a></li>
-</ul></article>
+</ul>
+</article>
 <article>
 <h3>Mikä ihmeen Ohjaamo?</h3>
 <p class="att">Liite alkuperäisellä taululla: video &quot;Hukassa&quot; (YouTube) (ei mukana tässä kopiossa)</p>
 <ul>
-</ul></article>
-</section>
-<section id="s4"><h2>Pääsyrajat ja tilastot</h2>
+</ul>
+</article>
+</div></section>
+<section id="s4" style="--hue:394"><h2>Pääsyrajat ja tilastot <small>7</small></h2><div class="cards">
 <article>
 <h3>Yliopistot ja korkeakoulut, todistusvalintojen pisteytys</h3>
 <p class="card">yliopistovalinnat.fi | Todistusvalinta - Yliopistovalinnat.fi</p>
 <ul>
 <li class="ok"><a href="https://yliopistovalinnat.fi/todistusvalinta">yliopistovalinnat.fi</a></li>
-</ul></article>
+</ul>
+</article>
 <article>
 <h3>Todistusvalinta.fi-laskuri</h3>
 <p class="card">todistusvalinta.fi | Todistusvalintalaskuri</p>
 <ul>
 <li class="ok"><a href="https://todistusvalinta.fi/?fbclid=IwAR3_a5ExlpXXZXwe9I0Ih1NZxCZ3LEkxqABOHX6eUXn0ofLg2hWhvY9eCjM">todistusvalinta.fi</a></li>
-</ul></article>
+</ul>
+</article>
 <article>
 <h3>Mafylaskuri.fi korkeakoulujen pisterajojen vertailuun</h3>
 <p class="card">mafylaskuri.fi | Mafy-laskuri - Työkalu todistuspisteiden vertailuun</p>
 <ul>
 <li class="ok"><a href="https://mafylaskuri.fi/">mafylaskuri.fi</a></li>
-</ul></article>
+</ul>
+</article>
 <article>
+<img src="img/tilastot.jpg" alt="Pylväsdiagrammi puhelimen näytöllä" loading="lazy">
 <h3>Ammattikorkeakoulujen todistusvalinta</h3>
 <p>Ammattikorkeakoulujen todistusvalinta</p>
-<p class="att">Liite alkuperäisellä taululla: link preview image (ei mukana tässä kopiossa)</p>
 <ul>
 <li class="ok"><a href="https://www.ammattikorkeakouluun.fi/hakijalle/valintatavat/todistusvalinta/">Ammattikorkeakoulujen todistusvalinta</a></li>
-</ul></article>
-<article>
+</ul>
+</article>
+<article class="needs-check">
 <h3>Vipusen tilastot</h3>
 <p>Korkeakoulut</p>
 <ul>
 <li class="check-by-hand"><a href="https://vipunen.fi/fi-fi/_layouts/15/xlviewer.aspx?id=%2Ffi-fi%2FRaportit%2FHaku-+ja+valintatiedot+-+korkeakoulu+-+pisterajat.xlsb&amp;fbclid=IwAR0CqgwKt4E4ZOjnV6tR7yswwHgaTTWlCNOwg3tNA5U0Ju7Rx6ORf6-dnKY">Korkeakoulut</a> <span class="m chk">tarkista käsin</span></li>
-</ul></article>
+</ul>
+</article>
 <article>
 <h3>Todistusvalintalaskuri: ammatillisen koulutuksen pohjalta korkeakouluun</h3>
 <p class="card">todistusvalinta.fi | Site Title</p>
 <ul>
 <li class="ok"><a href="https://todistusvalinta.fi/ammatillinen-laskuri?fbclid=IwAR1XZ-2Ykz8dSQJ8yuSbIqQG3sV69WW4JGIWExbiu7_CyL-F9BWKeCCs7Ps">todistusvalinta.fi</a></li>
-</ul></article>
+</ul>
+</article>
 <article>
 <h3>Korkeakoulujen pisterajoja</h3>
 <p class="card">korkeakouluun.com | Korkeakouluun.com</p>
 <ul>
 <li class="ok"><a href="https://Korkeakouluun.com/">korkeakouluun.com</a></li>
-</ul></article>
-</section>
-<section id="s5"><h2>Ylioppilaskirjoitukset ja opiskelutaidot</h2>
+</ul>
+</article>
+</div></section>
+<section id="s5" style="--hue:425"><h2>Ylioppilaskirjoitukset ja opiskelutaidot <small>10</small></h2><div class="cards">
 <article>
 <h3>Mitä kannattaa huomioida ylioppilastutkintoa suunnitellessa?</h3>
 <p class="att">Liite alkuperäisellä taululla: video &quot;Ylioppilastutkinnon suunnittelu&quot; (YouTube) (ei mukana tässä kopiossa)</p>
 <ul>
-</ul></article>
-<article>
+</ul>
+</article>
+<article class="needs-check">
+<img src="img/abitti.jpg" alt="Julisteen kuva: Abitti – An Unexpected Journey, mies pitelee kannettavaa tietokonetta" loading="lazy">
 <h3>Ylioppilaskirjoitukset</h3>
-<p class="att">Liite alkuperäisellä taululla: image (ei mukana tässä kopiossa)</p>
 <ul>
 <li class="ok"><a href="https://www.ylioppilastutkinto.fi/fi/tutkinnon-suorittaminen/tietoa-kokelaalle">https://www.ylioppilastutkinto.fi/fi/tutkinnon-suorittaminen/tietoa-kokelaalle</a></li>
 <li class="ok"><a href="https://www.ylioppilastutkinto.fi/fi/tutkinnon-suorittaminen/tutkinnon-rakenne">https://www.ylioppilastutkinto.fi/fi/tutkinnon-suorittaminen/tutkinnon-rakenne</a></li>
@@ -419,66 +483,76 @@ li.check-by-hand a{color:#a04a00} small{color:#777} footer{padding:1rem;color:#5
 <li class="ok"><a href="https://lukufiilis.fi/ilmiot/viime-hetken-vinkit-yo-kirjoituksiin/">https://lukufiilis.fi/ilmiot/viime-hetken-vinkit-yo-kirjoituksiin/</a></li>
 <li class="ok"><a href="https://markkuperala.com/yo-kirjoitukset/abille-tarkoitetut-sivut-koottuna/">https://markkuperala.com/yo-kirjoitukset/abille-tarkoitetut-sivut-koottuna/</a></li>
 <li class="ok"><a href="http://kirjoista-sekaisin.blogspot.com/2018/03/10-vinkkia-ylioppilaskirjoituksiin-ja.html">http://kirjoista-sekaisin.blogspot.com/2018/03/10-vinkkia-ylioppilaskirjoituksiin-ja.html</a></li>
-</ul></article>
+</ul>
+</article>
 <article>
 <h3>Opinvoimala-materiaalit kokonaisuutena</h3>
 <p class="card">opinvoimala.fi | Opinvoimala</p>
 <ul>
 <li class="ok"><a href="https://www.opinvoimala.fi/?fbclid=IwAR1XhDUYowQzQzx6LdevDyKDI8cKaRHAFNzGRpehUuZg3FWSQhpbvCjB44s">opinvoimala.fi</a></li>
-</ul></article>
+</ul>
+</article>
 <article>
 <h3>Ylioppilaskirjoitusten lukusuunnitelman pohjia</h3>
 <p class="att">Liite alkuperäisellä taululla: PDF &quot;jaksokalenteri-5&quot; (ei mukana tässä kopiossa)</p>
 <ul>
-</ul></article>
+</ul>
+</article>
 <article>
 <h3>Taito- ja taideaineiden ylioppilaskokeet (S2029 lähtien)</h3>
 <p class="card">ylioppilastutkinto.fi | Taito- ja taideaineiden ylioppilaskokeet</p>
 <ul>
 <li class="ok"><a href="https://www.ylioppilastutkinto.fi/fi/tutkinnon-toimeenpano/taito-ja-taideaineiden-ylioppilaskokeet?fbclid=IwZnRzaAPfK5pleHRuA2FlbQIxMQBzcnRjBmFwcF9pZAo2NjI4NTY4Mzc5AAEehFthI_KJoJirS8yf9zYTJraZSUEenofjssxowioDaKy-Ao0vdEojfXv1jvw_aem_GKL4p1wGNj7ss-fWBchHDg">ylioppilastutkinto.fi</a></li>
-</ul></article>
+</ul>
+</article>
 <article>
 <h3>Matematiikan maksuttomia abi-kertauksia</h3>
 <p class="card">yo-valmennus.fi | Etusivu - Yo-valmennus.fi</p>
 <p>Hox! Sivusto voi sisältää mainontaa. Jatko-opintoihin liittyvät valmennuskurssit ovat heillä maksullisia.</p>
 <ul>
 <li class="ok"><a href="https://yo-valmennus.fi/?fbclid=IwRlRTSAR-ChxleHRuA2FlbQIxMQBzcnRjBmFwcF9pZAo2NjI4NTY4Mzc5AAEeyw2iKgmnqD-2pdGol_7hxp8Pb3810A7QwXr0GCQphCxUKHcG0fdiC9b0VEU_aem_6_HRftuciuPPkNNZCV-cuQ">yo-valmennus.fi</a></li>
-</ul></article>
+</ul>
+</article>
 <article>
 <h3>Muistiinpanotapoja</h3>
 <p class="card">opinvoimala.fi | Opinvoimala.fi</p>
 <ul>
 <li class="ok"><a href="https://opinvoimala.fi/sivu/muistiinpanotapoja">opinvoimala.fi</a></li>
-</ul></article>
+</ul>
+</article>
 <article>
 <h3>Lukutekniikat</h3>
 <p class="card">opinvoimala.fi | Opinvoimala.fi</p>
 <ul>
 <li class="ok"><a href="https://opinvoimala.fi/sivu/lukutekniikat">opinvoimala.fi</a></li>
 <li class="ok"><a href="https://opinvoimala.fi/sivu/lukutekniikat">https://opinvoimala.fi/sivu/lukutekniikat</a></li>
-</ul></article>
+</ul>
+</article>
 <article>
 <h3>Vinkkejä kielten opiskeluun</h3>
 <p class="card">opinvoimala.fi | Opinvoimala.fi - Kielet</p>
 <ul>
 <li class="ok"><a href="https://opinvoimala.fi/sivu/kielet">opinvoimala.fi</a></li>
-</ul></article>
+</ul>
+</article>
 <article>
 <h3>Lukusuunnitelmapohja</h3>
 <p class="att">Liite alkuperäisellä taululla: PDF &quot;Lukusuunnitelmapohja&quot; (ei mukana tässä kopiossa)</p>
 <ul>
-</ul></article>
-</section>
-<section id="s6"><h2>Kansainvälisyys</h2>
+</ul>
+</article>
+</div></section>
+<section id="s6" style="--hue:456"><h2>Kansainvälisyys <small>5</small></h2><div class="cards">
 <article>
 <h3>Opintoihin ulkomaille</h3>
 <p class="card">opintoihinulkomaille.fi | Opintoihin ulkomaille - Tie tulevaisuuteen -hankkeen osakokonaisuus</p>
 <ul>
 <li class="ok"><a href="https://www.opintoihinulkomaille.fi/">opintoihinulkomaille.fi</a></li>
-</ul></article>
-<article>
+</ul>
+</article>
+<article class="needs-check">
+<img src="img/kansainvalisyys.jpg" alt="Kaksi ihmistä laiturilla auringonlaskussa" loading="lazy">
 <h3>(untitled post; its text is the link list below)</h3>
-<p class="att">Liite alkuperäisellä taululla: image (ei mukana tässä kopiossa)</p>
 <ul>
 <li class="ok"><a href="https://www.oph.fi/fi/kansainvalisyys/kansainvalistymispalvelut-yksiloille">https://www.oph.fi/fi/kansainvalisyys/kansainvalistymispalvelut-yksiloille</a></li>
 <li class="check-by-hand"><a href="https://www.bachelorsportal.com/">https://www.bachelorsportal.com/</a> <span class="m chk">tarkista käsin</span></li>
@@ -489,35 +563,40 @@ li.check-by-hand a{color:#a04a00} small{color:#777} footer{padding:1rem;color:#5
 <li class="ok"><a href="https://www.britishcouncil.fi/">https://www.britishcouncil.fi/</a></li>
 <li class="check-by-hand"><a href="https://www.oph.fi/fi/edufi-harjoittelu">https://www.oph.fi/fi/edufi-harjoittelu</a> <span class="m chk">tarkista käsin</span></li>
 <li class="ok"><a href="https://www.fulbright.fi/fi?fbclid=IwAR2VJW1uailxGVBgqQDrHKQK5uuGo-6ma8XoRWH6SuNeGKKy9WNuhxyeaMU">https://www.fulbright.fi/fi?fbclid=IwAR2VJW1uailxGVBgqQDrHKQK5uuGo-6ma8XoRWH6SuNeGKKy9WNuhxyeaMU</a></li>
-</ul></article>
+</ul>
+</article>
 <article>
 <h3>Motivaatiokirje ulkomailla opiskelua varten</h3>
 <p class="card">studentum.fi | Näin kirjoitat motivaatiokirjeen ulkomailla opiskelua varten</p>
 <ul>
 <li class="ok"><a href="https://www.studentum.fi/loyda-koulutuksesi/opiskelu-ulkomailla/motivaatiokirjeen-kirjoittaminen-21724">studentum.fi</a></li>
-</ul></article>
+</ul>
+</article>
 <article>
 <h3>Discover EU -matkakorttihaku maailmalle</h3>
 <p class="card">youth.europa.eu | DiscoverEU – hakuaika on päättynyt | Euroopan nuorisoportaali</p>
 <p>Haku on kaksi kertaa vuodessa.</p>
 <ul>
 <li class="ok"><a href="https://youth.europa.eu/discovereu_fi?fbclid=IwZnRzaAQwRzxmZGlkFlA5kQMS6JGFzPQwKG-fzJcFDj3LOqJleHRuA2FlbQIxMQBzcnRjBmFwcF9pZAo2NjI4NTY4Mzc5AAEe_yQKHikW0ybE501S7_gomwKFVFczR02T32am5JuYN1lQhdFJimkpoRGKRIU_aem_nUc9aSANtaxlFh4zmaoloQ">youth.europa.eu</a></li>
-</ul></article>
+</ul>
+</article>
 <article>
 <h3>Opiskelumahdollisuuksia Kanadassa</h3>
 <p class="card">educanada.ca | EduCanada</p>
 <ul>
 <li class="ok"><a href="https://www.educanada.ca/menu.aspx?lang=eng&amp;fbclid=IwdGRjcAUImSVwZG9mBWZkaWQWUN35YnXt5J0rx7KqOA7PwzXeFda42mV4dG4DYWVtAjExAHNydGMGYXBwX2lkCjY2Mjg1NjgzNzkAAR4wr3BC9VEJjv1RVovpiBBWeEw6rg57OJozDd6so5FXIRLD5r4NvslFI2zh0A_aem_YMp-2P3iLUeIuljByXxaag">educanada.ca</a></li>
-</ul></article>
-</section>
-<section id="s7"><h2>Oma hyvinvointi</h2>
+</ul>
+</article>
+</div></section>
+<section id="s7" style="--hue:487"><h2>Oma hyvinvointi <small>3</small></h2><div class="cards">
 <article>
+<img src="img/hyvinvointi.jpg" alt="Metsäinen jokimaisema syksyllä" loading="lazy">
 <h3>Vinkkejä hyvinvointiin</h3>
-<p class="att">Liite alkuperäisellä taululla: image (ei mukana tässä kopiossa)</p>
 <ul>
 <li class="ok"><a href="https://www.mielenterveystalo.fi/fi/opiskelijat">https://www.mielenterveystalo.fi/fi/opiskelijat</a></li>
-</ul></article>
-<article>
+</ul>
+</article>
+<article class="needs-check">
 <h3>Vinkkejä ja työkaluja rentoutumiseen ja hyvinvoinnin mittareita</h3>
 <p>Kuormitusmittari:</p>
 <p>Testaa kolme rentoutumisharjoitusta | Paineessa | Abitreenit | yle.fi</p>
@@ -533,60 +612,69 @@ li.check-by-hand a{color:#a04a00} small{color:#777} footer{padding:1rem;color:#5
 <li class="ok"><a href="https://www.youtube.com/watch?v=8ZY78mNG2_Q&amp;list=PLYvuCDT0qzDGnzJloVER9zxsUQiY2U9Ej">https://www.youtube.com/watch?v=8ZY78mNG2_Q&amp;list=PLYvuCDT0qzDGnzJloVER9zxsUQiY2U9Ej</a></li>
 <li class="updated"><a href="https://yle.fi/a/20-196869">Testaa kolme rentoutumisharjoitusta | Paineessa | Abitreenit | yle.fi</a> <span class="m upd">päivitetty</span> <small>(taululla: https://yle.fi/aihe/artikkeli/2017/10/11/testaa-kolme-rentoutumisharjoitusta)</small></li>
 <li class="ok"><a href="https://oivamieli.fi/dashboard.php">Oiva - Harjoitukset (oivamieli.fi)</a></li>
-</ul></article>
+</ul>
+</article>
 <article>
 <h3>Omaväylä-kuntoutus</h3>
 <p class="card">kela.fi | Oma väylä-kuntoutus</p>
 <p>”Oma väylä -kuntoutus on tarkoitettu 16-29-vuotiaille, joilla on autismikirjon häiriö ilman kognitiivisen kehityksen häiriötä (Aspergerin oireyhtymä) tai aktiivisuuden ja tarkkaavuuden häiriö (ADHD tai ADD). Kuntoutuksen tavoitteena on vahvistaa opiskelu- ja työelämätaitoja, arjen hallintaa sekä sosiaalisia taitoja. Kuntoutus on maksuton.”</p>
 <ul>
 <li class="ok"><a href="https://www.kela.fi/oma-vayla-kuntoutus">kela.fi</a></li>
-</ul></article>
-</section>
-<section id="s8"><h2>Koulutushakuja</h2>
+</ul>
+</article>
+</div></section>
+<section id="s8" style="--hue:518"><h2>Koulutushakuja <small>4</small></h2><div class="cards">
 <article>
 <h3>Korkeakoulujen yhteishaku ja tutkinnot</h3>
 <p class="card">Opintopolku.fi</p>
 <ul>
 <li class="updated"><a href="https://opintopolku.fi/konfo/">Opintopolku.fi</a> <span class="m upd">päivitetty</span> <small>(taululla: https://opintopolku.fi/)</small></li>
 <li class="ok"><a href="https://opintopolku.fi/konfo/fi/sivu/korkeakoulujen-yhteishaku">https://opintopolku.fi/konfo/fi/sivu/korkeakoulujen-yhteishaku</a></li>
-</ul></article>
+</ul>
+</article>
 <article>
+<img src="img/koulutushaku.jpg" alt="Sormi tablettitietokoneella, ympärillä kysymysmerkkejä" loading="lazy">
 <h3>Koulutus.fi (pitkät ja lyhyemmät koulutukset)</h3>
-<p class="att">Liite alkuperäisellä taululla: image (ei mukana tässä kopiossa)</p>
 <ul>
 <li class="ok"><a href="https://www.koulutus.fi/haku/">https://www.koulutus.fi/haku/</a></li>
-</ul></article>
+</ul>
+</article>
 <article>
 <h3>Fitech Maksuttomia yliopistokursseja</h3>
 <ul>
 <li class="ok"><a href="https://fitech.io/fi/">https://fitech.io/fi/</a></li>
-</ul></article>
+</ul>
+</article>
 <article>
 <h3>Studentum, koulutushaku</h3>
 <ul>
 <li class="ok"><a href="https://www.studentum.fi/">https://www.studentum.fi/</a></li>
-</ul></article>
-</section>
-<section id="s9"><h2>Opiskelijan etuudet ja asuminen</h2>
+</ul>
+</article>
+</div></section>
+<section id="s9" style="--hue:549"><h2>Opiskelijan etuudet ja asuminen <small>4</small></h2><div class="cards">
 <article>
+<img src="img/asuminen.jpg" alt="Oranssilla seinällä kettu ja kahvikuppi viivapiirroksena" loading="lazy">
 <h3>Asuminen ja opiskelijan etuudet</h3>
-<p class="att">Liite alkuperäisellä taululla: image (ei mukana tässä kopiossa)</p>
 <ul>
 <li class="ok"><a href="https://nal.fi/">https://nal.fi/</a></li>
 <li class="ok"><a href="https://nal.fi/materiaalit/">https://nal.fi/materiaalit/</a></li>
-</ul></article>
+</ul>
+</article>
 <article>
 <h3>Opiskelijan etuudet/tuet</h3>
 <p class="card">kela.fi | Opiskelijan tuet</p>
 <ul>
 <li class="ok"><a href="https://www.kela.fi/opiskelu">kela.fi</a></li>
-</ul></article>
+</ul>
+</article>
 <article>
 <h3>Kelan ohjeet valmistuvalle</h3>
 <p class="card">kela.fi | Vastavalmistunut, oletko ilman työpaikkaa?</p>
 <ul>
 <li class="ok"><a href="https://www.kela.fi/ajankohtaista/vastavalmistunut-oletko-ilman-tyopaikkaa?fbclid=IwZnRzaARxnmRleHRuA2FlbQIxMQBzcnRjBmFwcF9pZAo2NjI4NTY4Mzc5AAEeqSZxJynt0bAyF70df1vvpLn3CWzNDVNxpGYhJTnPVMNz2kNDbELkcF_0U7M_aem_mHFi2MiMQp90TwfoXw01RQ">kela.fi</a></li>
-</ul></article>
+</ul>
+</article>
 <article>
 <h3>Opintoseteli</h3>
 <p class="card">opin.fi | Opintoseteli - Opin.fi</p>
@@ -594,10 +682,11 @@ li.check-by-hand a{color:#a04a00} small{color:#777} footer{padding:1rem;color:#5
 <ul>
 <li class="ok"><a href="https://opin.fi/fi/opintoseteli">opin.fi</a></li>
 <li class="ok"><a href="https://opin.fi/fi/opintoseteli">https://opin.fi/fi/opintoseteli</a></li>
-</ul></article>
-</section>
-<section id="s10"><h2>Työnhaku</h2>
-<article>
+</ul>
+</article>
+</div></section>
+<section id="s10" style="--hue:580"><h2>Työnhaku <small>4</small></h2><div class="cards">
+<article class="needs-check">
 <h3>Työnhaku</h3>
 <p class="card">google.fi | visuaalinen cv - Google-haku</p>
 <p>Työhakemus/motivaatiokirje ja ansioluettelo</p>
@@ -611,25 +700,29 @@ li.check-by-hand a{color:#a04a00} small{color:#777} footer{padding:1rem;color:#5
 <li class="ok"><a href="https://www.positiivinenoppiminen.fi/wp-content/uploads/2020/06/3_100_vahvuutta.pdf">100 vahvuutta -lista</a></li>
 <li class="ok"><a href="https://kaisavuorinen.com/uncategorized-fi/luonteenvahvuudet-jaoteltuina/">Luonteenvahvuudet jaoteltuina</a></li>
 <li class="check-by-hand"><a href="https://kokeile.tyomarkkinatori.fi/">Työmarkkinatori - töiden ja tekijöiden kohtaamispaikka</a> <span class="m chk">tarkista käsin</span></li>
-</ul></article>
+</ul>
+</article>
 <article>
 <h3>Kesäduunari-info</h3>
 <ul>
 <li class="ok"><a href="https://www.kesaduunari.fi/">https://www.kesaduunari.fi/</a></li>
-</ul></article>
+</ul>
+</article>
 <article>
 <h3>Työnhaku, Nuortennetti</h3>
 <p class="card">nuortennetti.fi | Työ - Nuortennetti</p>
 <ul>
 <li class="ok"><a href="https://www.nuortennetti.fi/koulu-ja-tyo/tyo/">Työnhaku, Nuortennetti</a></li>
-</ul></article>
+</ul>
+</article>
 <article>
 <h3>Kelan ohjeet valmistuvalle</h3>
 <p class="card">kela.fi | Vastavalmistunut, oletko ilman työpaikkaa?</p>
 <ul>
 <li class="ok"><a href="https://www.kela.fi/ajankohtaista/vastavalmistunut-oletko-ilman-tyopaikkaa?fbclid=IwZnRzaARxnmRleHRuA2FlbQIxMQBzcnRjBmFwcF9pZAo2NjI4NTY4Mzc5AAEeqSZxJynt0bAyF70df1vvpLn3CWzNDVNxpGYhJTnPVMNz2kNDbELkcF_0U7M_aem_mHFi2MiMQp90TwfoXw01RQ">kela.fi</a></li>
-</ul></article>
-</section>
+</ul>
+</article>
+</div></section>
 </main>
-<footer>Kopio Padlet-taulusta https://padlet.com/nheikkin/jatko-opinnot-pahkinankuoressa-qbzj0h0d1idg0z53, otettu 4.12.2026. Linkit tarkistettu 4.12.2026: 122 toimii, 13 päivitetty, 14 tarkistettava käsin (merkitty sivulla).</footer>
+<footer>Kopio Padlet-taulusta https://padlet.com/nheikkin/jatko-opinnot-pahkinankuoressa-qbzj0h0d1idg0z53, otettu 4.12.2026. Linkit tarkistettu 4.12.2026: 122 toimii, 13 päivitetty, 14 tarkistettava käsin (merkitty sivulla). Kuvat: taulun omat liitteet (8), pienennetty. Muut liitteet (PDF-tiedostot ja videot) ovat vain alkuperäisellä taululla.</footer>
 </body></html>

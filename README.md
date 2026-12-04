@@ -6,3 +6,5 @@ https://padlet.com/nheikkin/jatko-opinnot-pahkinankuoressa-qbzj0h0d1idg0z53
 Copied 2026-12-04. Every link was checked the same day: moved links that were obvious are updated (the old address is shown beside them),
 and links that are gone or not obviously the same page are marked "tarkista käsin" on the page. Attachments (images, PDFs, videos) of the
 board are not in this copy.
+
+Redesigned 2026-12-04 as a card board by section. It holds the board's own uploaded pictures (8, reduced to web size) and a copy of the public AMK-kortit PDF; other attachments are only on the original board.
