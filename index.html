@@ -5,10 +5,10 @@
 :root{--bg:#f4f1f8;--ink:#1d1b20}
 *{box-sizing:border-box} body{font:16px/1.5 system-ui,sans-serif;margin:0;color:var(--ink);background:var(--bg)}
 header{background:#4a2273;color:#fff;padding:1.4rem 1rem 1.2rem} header h1{margin:0 0 .3rem;font-size:1.6rem} header p{margin:0;opacity:.9}
-nav{display:flex;gap:.4rem;padding:.6rem 1rem;background:#e6d9f2;position:sticky;top:0;z-index:5;overflow-x:auto;flex-wrap:nowrap;box-shadow:0 2px 4px #0002}
-nav a{white-space:nowrap;background:#fff;border-radius:1rem;padding:.25rem .8rem;text-decoration:none;color:#4a2273;font-size:.9rem;border:2px solid hsl(var(--h),55%,60%)}
+nav{display:flex;gap:.4rem;padding:.6rem 1rem;background:#e6d9f2;position:sticky;top:0;z-index:5;flex-wrap:wrap;box-shadow:0 2px 4px #0002}
+nav a{background:#fff;border-radius:1rem;padding:.25rem .8rem;text-decoration:none;color:#4a2273;font-size:.9rem;border:2px solid hsl(var(--h),55%,60%)}
 main{max-width:80rem;margin:0 auto;padding:0 1rem 3rem}
-section{margin-top:1.6rem;scroll-margin-top:3.5rem}
+section{margin-top:1.6rem;scroll-margin-top:6rem}
 section h2{margin:0 0 .6rem;padding:.5rem .9rem;border-radius:.5rem;background:hsl(var(--hue),45%,32%);color:#fff;font-size:1.15rem} section h2 small{font-weight:400;opacity:.8;margin-left:.4rem}
 .cards{columns:17rem;column-gap:.8rem}
 article{break-inside:avoid;margin:0 0 .8rem;background:#fff;border-radius:.6rem;overflow:hidden;box-shadow:0 1px 3px #0003;padding:0 .9rem .7rem;border-top:4px solid hsl(var(--hue),50%,55%)}
@@ -20,6 +20,7 @@ article h3{margin:.7rem 0 .3rem;font-size:1.02rem;line-height:1.3;overflow-wrap:
 .att{font-style:italic;color:#666;font-size:.9rem} ul{margin:.3rem 0 0;padding-left:1.1rem} li{margin:.2rem 0;overflow-wrap:anywhere}
 .m{font-size:.72rem;border-radius:.3rem;padding:.05rem .4rem;margin-left:.3rem;white-space:nowrap} .upd{background:#d7ecff} .chk{background:#ffe0a8;font-weight:600}
 li.check-by-hand a{color:#a04a00} small{color:#777} footer{padding:1rem;color:#555;font-size:.85rem;text-align:center}
+@media(max-width:700px){nav{position:static} nav a{padding:.55rem .9rem;font-size:1rem} section{scroll-margin-top:1rem}}
 @media(max-width:520px){header h1{font-size:1.3rem} article img{height:9rem}}
 </style></head><body>
 <header><h1>Jatko-opinnot pähkinänkuoressa</h1><p>Follow Your Dreams ❤️ (sivuston koonti Nina Heikkinen), päivitetty 12/2026.</p></header>
